@@ -2,12 +2,16 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 44,
- "nome": "0.44-teste",
+ "versao": 45,
+ "nome": "0.45-teste",
  "notas": [
-  "Arte nova na fase 2 e no druida. A fase 2 agora só tem monstros e chefes próprios: Carrapicho, Esporão, Medusa, Pisca-fundo e a Hidra de Pétalas. Magias menores."
+  "Modo de teste com menu novo: fases, chefes, criaturas, heróis, magias, equipamentos, golpes e opções, cada assunto em sua aba",
+  "Corrigido: o atalho do modo de teste abria a versão antiga da segunda fase",
+  "Dá para começar em qualquer trecho das duas fases e chamar qualquer chefe ou criatura",
+  "Na versão de teste, o mapa abre todas as fases prontas, em todas as dificuldades",
+  "Arte nova: Carrapicho, Esporão, Medusa-da-gruta, Pisca-fundo e Hidra de Pétalas"
  ],
- "arquivo": "Veyrclaw_atualizacao_0.44-teste.zip",
- "tamanho": 14489689,
- "sha256": "f36a71d626f3f516577ac161f5098596ada6516d8bcddfc16107893d5f54d299"
+ "arquivo": "Veyrclaw_atualizacao_0.45-teste.zip",
+ "tamanho": 15951904,
+ "sha256": "6b5991c56f3fc95cff1ab8a943dee3359560cecaa04018258b4f8c96f3a36f01"
 }
