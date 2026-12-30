@@ -2,12 +2,12 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 43,
- "nome": "0.43-teste",
+ "versao": 44,
+ "nome": "0.44-teste",
  "notas": [
-  "Fase 2 completa (mata, gruta e boca do mar), druida de apoio, novo Avatar dos Elementos e atualização automática."
+  "Arte nova na fase 2 e no druida. A fase 2 agora só tem monstros e chefes próprios: Carrapicho, Esporão, Medusa, Pisca-fundo e a Hidra de Pétalas. Magias menores."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.43-teste.zip",
- "tamanho": 7719870,
- "sha256": "0b4dcfb27765ede5c469715ca57d595a6ac023029f9ba93bb80a0e70069968a7"
+ "arquivo": "Veyrclaw_atualizacao_0.44-teste.zip",
+ "tamanho": 14489689,
+ "sha256": "f36a71d626f3f516577ac161f5098596ada6516d8bcddfc16107893d5f54d299"
 }
