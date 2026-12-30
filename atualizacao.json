@@ -2,16 +2,16 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 45,
- "nome": "0.45-teste",
+ "versao": 46,
+ "nome": "0.46-teste",
  "notas": [
-  "Modo de teste com menu novo: fases, chefes, criaturas, heróis, magias, equipamentos, golpes e opções, cada assunto em sua aba",
-  "Corrigido: o atalho do modo de teste abria a versão antiga da segunda fase",
-  "Dá para começar em qualquer trecho das duas fases e chamar qualquer chefe ou criatura",
-  "Na versão de teste, o mapa abre todas as fases prontas, em todas as dificuldades",
-  "Arte nova: Carrapicho, Esporão, Medusa-da-gruta, Pisca-fundo e Hidra de Pétalas"
+  "O jogo parou de travar: na segunda fase, cada quadro é desenhado mais de 20 vezes mais rápido",
+  "As criaturas são carregadas antes de aparecer, sem engasgo",
+  "Se o aparelho ficar lento, os efeitos do cenário diminuem sozinhos (Configurações, Tela)",
+  "Novo: mostrar os quadros por segundo na tela",
+  "Corrigido: o fundo podia ficar verde ao sair do jogo e voltar"
  ],
- "arquivo": "Veyrclaw_atualizacao_0.45-teste.zip",
- "tamanho": 15951904,
- "sha256": "6b5991c56f3fc95cff1ab8a943dee3359560cecaa04018258b4f8c96f3a36f01"
+ "arquivo": "Veyrclaw_atualizacao_0.46-teste.zip",
+ "tamanho": 15956609,
+ "sha256": "9429e996c7fa0de9c3dae9128f57eac001dd66d33fe966d43dcab9388867a8d3"
 }
