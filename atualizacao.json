@@ -2,16 +2,16 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 46,
- "nome": "0.46-teste",
+ "versao": 47,
+ "nome": "0.47-teste",
  "notas": [
-  "O jogo parou de travar: na segunda fase, cada quadro é desenhado mais de 20 vezes mais rápido",
-  "As criaturas são carregadas antes de aparecer, sem engasgo",
-  "Se o aparelho ficar lento, os efeitos do cenário diminuem sozinhos (Configurações, Tela)",
-  "Novo: mostrar os quadros por segundo na tela",
-  "Corrigido: o fundo podia ficar verde ao sair do jogo e voltar"
+  "Fase 3: atravesse o mar de barco, enfrente o Krakar, a praia e as ruínas do Sol",
+  "Doze criaturas novas e dois chefes: Krakar, o rochedo vivo, e Íris, o Rei Mandril",
+  "O castelo ganhou uma taverna: os heróis que você não está usando comem lá, com clientes, bardo e garçom",
+  "Cada loja do castelo tem o seu responsável, e moradores andam e conversam pelas salas",
+  "Ao terminar a fase 2, dá para seguir direto para a fase 3"
  ],
- "arquivo": "Veyrclaw_atualizacao_0.46-teste.zip",
- "tamanho": 15956609,
- "sha256": "9429e996c7fa0de9c3dae9128f57eac001dd66d33fe966d43dcab9388867a8d3"
+ "arquivo": "Veyrclaw_atualizacao_0.47-teste.zip",
+ "tamanho": 35429215,
+ "sha256": "4c83eb0645a7892002c73abac4e7b4af185d1e191445d88ed53c2d46ad948853"
 }
