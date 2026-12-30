@@ -1,0 +1,13 @@
+{
+ "app": "com.veyrclaw.clearriver",
+ "formato": 1,
+ "base": 42,
+ "versao": 43,
+ "nome": "0.43-teste",
+ "notas": [
+  "Fase 2 completa (mata, gruta e boca do mar), druida de apoio, novo Avatar dos Elementos e atualização automática."
+ ],
+ "arquivo": "Veyrclaw_atualizacao_0.43-teste.zip",
+ "tamanho": 7719870,
+ "sha256": "0b4dcfb27765ede5c469715ca57d595a6ac023029f9ba93bb80a0e70069968a7"
+}
