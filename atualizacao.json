@@ -2,18 +2,15 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 48,
- "nome": "0.48-teste",
+ "versao": 49,
+ "nome": "0.49-teste",
  "notas": [
-  "Seis poderes por postura, 24 novos, e você escolhe no castelo quais leva para a fase",
-  "O grupo caminha de uma tela para a outra, embarca, zarpa e desembarca em cena",
-  "Cada chefe tem a sua própria morte e uma relíquia que só ele derruba",
-  "Baús e fontes de cura agora fazem parte do cenário",
-  "Castelo com placas, saídas sinalizadas, botões na tela e moradores de vários tamanhos",
-  "Treino com um alvo para golpe de perto, um para projétil e um para poder",
-  "Mapa alinhado, dinheiro e itens reequilibrados e magias do druida mais limpas"
+  "Coop online: até 3 jogadores, cada um no seu aparelho. Crie a sala e passe o código de 4 letras",
+  "Celular joga com celular, com PC ou misturado",
+  "Quem cai volta para a mesma partida, e dá para entrar com a fase andando",
+  "Novo programa para Windows, com teclado e controle Bluetooth"
  ],
- "arquivo": "Veyrclaw_atualizacao_0.48-teste.zip",
- "tamanho": 39083018,
- "sha256": "508f04c545d6d4e002a3918c3422c7f9b23d11a1e2aa1edb68f448b5d641181c"
+ "arquivo": "Veyrclaw_atualizacao_0.49-teste.zip",
+ "tamanho": 39109319,
+ "sha256": "c59a30a3f50391eb23946a54324f9080298c6aeb21e09637b412b9dcb3a336db"
 }
