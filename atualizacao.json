@@ -2,15 +2,15 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 52,
- "nome": "0.51.1-teste",
+ "versao": 53,
+ "nome": "0.52-teste",
  "notas": [
-  "97 artes novas: cenários, criaturas e chefes da fase 1, golpes, magias dos heróis, armas, ícones e tela do jogo",
-  "Imagem nítida: o jogo agora desenha na resolução da sua tela, até 1920 × 1080, e desce sozinho se o aparelho ficar lento",
-  "Alvos de treino parados, sem rastro borrado atrás dos inimigos e com névoa mais leve",
-  "Explosões, chamas e raios da Vaelis com a arte pintada; os baús da fase 1, que estavam invisíveis, voltaram a aparecer"
+  "Mais leve: a cena é pintada uma vez só por quadro, e em tela de 120 Hz o jogo desenha 60 quadros por segundo. Dá para mudar em Configurações, na aba Tela",
+  "As criaturas voltam a cair ao serem derrotadas ou lançadas para o alto",
+  "Criaturas e chefes mais nítidos, com contorno escuro igual ao dos heróis",
+  "Taverna: mesas menores, heróis à vista, menos gente e mais sossego"
  ],
- "arquivo": "Veyrclaw_atualizacao_0.51.1-teste.zip",
- "tamanho": 102633454,
- "sha256": "0ad0e16617bce22463c07044c3e0d7de90bddf03591476dd44f7e778508e0d32"
+ "arquivo": "Veyrclaw_atualizacao_0.52-teste.zip",
+ "tamanho": 103542814,
+ "sha256": "1b1ea69a07c748c68a90e3a8d7017b6409a4168f1811e15ecebbeac8779e855b"
 }
