@@ -2,16 +2,16 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 54,
- "nome": "0.53-teste",
+ "versao": 55,
+ "nome": "0.54-teste",
  "notas": [
-  "Configurações reorganizadas em seis assuntos.",
-  "Arrume os botões na tela: lugar, tamanho, opacidade e esconder. Em Configurações, Botões na tela.",
-  "Os seis poderes ficam ao lado dos golpes, com recarga à vista.",
-  "Poderes só pelo botão ou também por combo, à sua escolha. Em Configurações, Jogo.",
-  "Modo de teste no canto de cima da tela inicial."
+  "Arte nova em quase tudo: 79 imagens refeitas no estilo dos heróis",
+  "Magias da Vaelis, Avatar do Thoren e flechas do Kael redesenhados",
+  "Elder Briarhorn em três formas, auras e entrada pintada dos chefes",
+  "Criaturas e chefes da fase 2 mais nítidos",
+  "Placas de ato, medalhas, sinais, barracas, passarinhos e carroça novos"
  ],
- "arquivo": "Veyrclaw_atualizacao_0.53-teste.zip",
- "tamanho": 103559520,
- "sha256": "b0562c23a1eca88994b71bd9503948261ff1bc788dd3f1f8a5c8f96846de5c53"
+ "arquivo": "Veyrclaw_atualizacao_0.54-teste.zip",
+ "tamanho": 103860662,
+ "sha256": "a872c97fcd24d50f4d3f2054298fd6ffa5265e74bde5458bc491e4cf43a06726"
 }
