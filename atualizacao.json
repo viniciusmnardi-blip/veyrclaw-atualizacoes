@@ -1,17 +1,16 @@
 {
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
- "base": 42,
- "versao": 55,
- "nome": "0.54-teste",
+ "base": 55,
+ "versao": 56,
+ "nome": "0.55-teste",
  "notas": [
-  "Arte nova em quase tudo: 79 imagens refeitas no estilo dos heróis",
-  "Magias da Vaelis, Avatar do Thoren e flechas do Kael redesenhados",
-  "Elder Briarhorn em três formas, auras e entrada pintada dos chefes",
-  "Criaturas e chefes da fase 2 mais nítidos",
-  "Placas de ato, medalhas, sinais, barracas, passarinhos e carroça novos"
+  "Controles 8BitDo, PlayStation e Xbox por Bluetooth. No celular é preciso instalar o APK 0.55 por cima do atual.",
+  "Em Configurações, Teclado e controle: escolha o tipo do controle, troque qualquer botão e teste cada um no desenho.",
+  "Seis atalhos, um para cada poder: segure LT ou L2 e aperte um botão. Também dá para usar a cruz direcional com um toque só.",
+  "Jogando sozinho, é só apertar o controle: ele assume e os botões da tela saem. Tocou na tela, eles voltam."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.54-teste.zip",
- "tamanho": 103860662,
- "sha256": "a872c97fcd24d50f4d3f2054298fd6ffa5265e74bde5458bc491e4cf43a06726"
+ "arquivo": "Veyrclaw_atualizacao_0.55-teste.zip",
+ "tamanho": 652084,
+ "sha256": "40d044f28a4584c47522f63cd91c49a2c4fbdbe61490f413ba589790e2c753e8"
 }
