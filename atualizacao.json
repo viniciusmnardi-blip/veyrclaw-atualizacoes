@@ -2,15 +2,16 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 42,
- "versao": 53,
- "nome": "0.52-teste",
+ "versao": 54,
+ "nome": "0.53-teste",
  "notas": [
-  "Mais leve: a cena é pintada uma vez só por quadro, e em tela de 120 Hz o jogo desenha 60 quadros por segundo. Dá para mudar em Configurações, na aba Tela",
-  "As criaturas voltam a cair ao serem derrotadas ou lançadas para o alto",
-  "Criaturas e chefes mais nítidos, com contorno escuro igual ao dos heróis",
-  "Taverna: mesas menores, heróis à vista, menos gente e mais sossego"
+  "Configurações reorganizadas em seis assuntos.",
+  "Arrume os botões na tela: lugar, tamanho, opacidade e esconder. Em Configurações, Botões na tela.",
+  "Os seis poderes ficam ao lado dos golpes, com recarga à vista.",
+  "Poderes só pelo botão ou também por combo, à sua escolha. Em Configurações, Jogo.",
+  "Modo de teste no canto de cima da tela inicial."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.52-teste.zip",
- "tamanho": 103542814,
- "sha256": "1b1ea69a07c748c68a90e3a8d7017b6409a4168f1811e15ecebbeac8779e855b"
+ "arquivo": "Veyrclaw_atualizacao_0.53-teste.zip",
+ "tamanho": 103559520,
+ "sha256": "b0562c23a1eca88994b71bd9503948261ff1bc788dd3f1f8a5c8f96846de5c53"
 }
