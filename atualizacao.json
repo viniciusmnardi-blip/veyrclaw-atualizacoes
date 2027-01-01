@@ -2,15 +2,15 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 56,
- "nome": "0.55-teste",
+ "versao": 57,
+ "nome": "0.56-teste",
  "notas": [
-  "Controles 8BitDo, PlayStation e Xbox por Bluetooth. No celular é preciso instalar o APK 0.55 por cima do atual.",
-  "Em Configurações, Teclado e controle: escolha o tipo do controle, troque qualquer botão e teste cada um no desenho.",
-  "Seis atalhos, um para cada poder: segure LT ou L2 e aperte um botão. Também dá para usar a cruz direcional com um toque só.",
-  "Jogando sozinho, é só apertar o controle: ele assume e os botões da tela saem. Tocou na tela, eles voltam."
+  "Fase 4, Fair View: a vila dos trolls, com doze telas, oito criaturas novas e dois chefes, Grumba e Gorrak.",
+  "A vila quebra: casas, tendas, cercas e portões. Cuidado com as estacas, o tronco e a gaiola. Elas também pegam os trolls.",
+  "Escolha de heróis com confirmação no centro da tela. Necromante e Ladino aparecem como Em breve.",
+  "Botões na tela em um arranjo novo. Os atalhos de golpe começam escondidos e voltam em Configurações. Quem já arrumou os seus não perde nada."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.55-teste.zip",
- "tamanho": 652084,
- "sha256": "40d044f28a4584c47522f63cd91c49a2c4fbdbe61490f413ba589790e2c753e8"
+ "arquivo": "Veyrclaw_atualizacao_0.56-teste.zip",
+ "tamanho": 15187926,
+ "sha256": "e1c97147397131ce7c654769ae2c7edae79034fb6769d2981177faa96da6eb74"
 }
