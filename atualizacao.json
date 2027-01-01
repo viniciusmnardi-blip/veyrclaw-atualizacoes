@@ -2,17 +2,17 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 60,
- "nome": "0.59-teste",
+ "versao": 61,
+ "nome": "0.60-teste",
  "notas": [
-  "Arte definitiva do mapa 5.",
-  "Níveis, atributos e armas mais simples. Três linhas de seis magias por herói, iguais para todas as armas. Seus pontos voltaram: distribua de novo.",
-  "Menus novos: barra de magias separada, manual de golpes, loja clara e explicação de cada magia.",
-  "Dificuldades Fácil, Normal e Difícil com bônus de experiência. Elite abre ao terminar o jogo.",
-  "Duas vidas extras para o grupo, um ponto de retorno e tela de pontos com seis metas.",
-  "Arqueiro com flecha que cruza a tela e recarga por flecha. Histórias dos heróis na seleção."
+  "Dois heróis novos: Corvan, o Necromante, e Rufo, o Ladino. Cada um com três armas e 18 magias.",
+  "Corvan envenena, levanta esqueletos que lutam por ele e recupera vida do que fere.",
+  "Rufo bate rápido, acerta pelas costas, atira facas e arma truques.",
+  "Seleção com ficha do herói: história, armas, magias e pontos fortes antes de começar.",
+  "Os seis heróis na taverna: quem não está em jogo fica à mesa.",
+  "Flecha do Kael menor. Ícones novos nos atributos, dificuldades, vidas e metas."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.59-teste.zip",
- "tamanho": 62763053,
- "sha256": "663549a37700b3ab777798104fc04f58852384a49577d407db3c135dabcdaf33"
+ "arquivo": "Veyrclaw_atualizacao_0.60-teste.zip",
+ "tamanho": 76289457,
+ "sha256": "c5be4fa156781fd275b48dd81b07da168be978b903f92815b0ff4a162b92b0ce"
 }
