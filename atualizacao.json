@@ -2,15 +2,17 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 59,
- "nome": "0.58-teste",
+ "versao": 60,
+ "nome": "0.59-teste",
  "notas": [
-  "Mapa 5, O Coração da Montanha: treze trechos descendo pela caverna, com cada vez mais lava.",
-  "Elevador em queda, trem sem freio, maré de lava, forja, reflexos e duas fugas.",
-  "Oito criaturas novas e três chefes: Malho, Tenaz e o dragão Ignarok.",
-  "No fim a montanha desmorona em cima do grupo. Dois itens raros novos."
+  "Arte definitiva do mapa 5.",
+  "Níveis, atributos e armas mais simples. Três linhas de seis magias por herói, iguais para todas as armas. Seus pontos voltaram: distribua de novo.",
+  "Menus novos: barra de magias separada, manual de golpes, loja clara e explicação de cada magia.",
+  "Dificuldades Fácil, Normal e Difícil com bônus de experiência. Elite abre ao terminar o jogo.",
+  "Duas vidas extras para o grupo, um ponto de retorno e tela de pontos com seis metas.",
+  "Arqueiro com flecha que cruza a tela e recarga por flecha. Histórias dos heróis na seleção."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.58-teste.zip",
- "tamanho": 48402368,
- "sha256": "17ceec52a14de71e5571d2f2454e1318654d9c6009c40e63a11d372442914f85"
+ "arquivo": "Veyrclaw_atualizacao_0.59-teste.zip",
+ "tamanho": 62763053,
+ "sha256": "663549a37700b3ab777798104fc04f58852384a49577d407db3c135dabcdaf33"
 }
