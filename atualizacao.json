@@ -2,15 +2,15 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 58,
- "nome": "0.57-teste",
+ "versao": 59,
+ "nome": "0.58-teste",
  "notas": [
-  "A vila dos trolls com a arte final: doze cenários, casas, portões, armadilhas e efeitos.",
-  "Criaturas, Grumba e Gorrak em poses novas, com chegada e derrota próprias.",
-  "Na taverna, os heróis que não estão em jogo sentam à mesa virados para a tela.",
-  "Retratos do Necromante e do Ladino na escolha de heróis, ainda como Em breve."
+  "Mapa 5, O Coração da Montanha: treze trechos descendo pela caverna, com cada vez mais lava.",
+  "Elevador em queda, trem sem freio, maré de lava, forja, reflexos e duas fugas.",
+  "Oito criaturas novas e três chefes: Malho, Tenaz e o dragão Ignarok.",
+  "No fim a montanha desmorona em cima do grupo. Dois itens raros novos."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.57-teste.zip",
- "tamanho": 30826466,
- "sha256": "008815e22e2922257a4ad3ec61a4045d0e473d7197f57cf5f0e0453544e1f19c"
+ "arquivo": "Veyrclaw_atualizacao_0.58-teste.zip",
+ "tamanho": 48402368,
+ "sha256": "17ceec52a14de71e5571d2f2454e1318654d9c6009c40e63a11d372442914f85"
 }
