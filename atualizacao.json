@@ -2,15 +2,15 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 57,
- "nome": "0.56-teste",
+ "versao": 58,
+ "nome": "0.57-teste",
  "notas": [
-  "Fase 4, Fair View: a vila dos trolls, com doze telas, oito criaturas novas e dois chefes, Grumba e Gorrak.",
-  "A vila quebra: casas, tendas, cercas e portões. Cuidado com as estacas, o tronco e a gaiola. Elas também pegam os trolls.",
-  "Escolha de heróis com confirmação no centro da tela. Necromante e Ladino aparecem como Em breve.",
-  "Botões na tela em um arranjo novo. Os atalhos de golpe começam escondidos e voltam em Configurações. Quem já arrumou os seus não perde nada."
+  "A vila dos trolls com a arte final: doze cenários, casas, portões, armadilhas e efeitos.",
+  "Criaturas, Grumba e Gorrak em poses novas, com chegada e derrota próprias.",
+  "Na taverna, os heróis que não estão em jogo sentam à mesa virados para a tela.",
+  "Retratos do Necromante e do Ladino na escolha de heróis, ainda como Em breve."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.56-teste.zip",
- "tamanho": 15187926,
- "sha256": "e1c97147397131ce7c654769ae2c7edae79034fb6769d2981177faa96da6eb74"
+ "arquivo": "Veyrclaw_atualizacao_0.57-teste.zip",
+ "tamanho": 30826466,
+ "sha256": "008815e22e2922257a4ad3ec61a4045d0e473d7197f57cf5f0e0453544e1f19c"
 }
