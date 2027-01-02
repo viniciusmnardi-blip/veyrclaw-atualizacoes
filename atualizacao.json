@@ -2,17 +2,19 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 62,
- "nome": "0.61-teste",
+ "versao": 63,
+ "nome": "0.62-teste",
  "notas": [
-  "Todos os heróis batem mais devagar no começo, e cada golpe pesa mais. A velocidade cresce com o nível e com a Agilidade.",
-  "Corvan agora bate de perto com o cajado. Segure o Forte e solte para lançar uma chama verde, uma de cada vez.",
-  "Vaelis: a faísca do Fraco segurado sai bem mais devagar no começo.",
-  "Depois de acertar, Defesa e Pulo saem do golpe na hora.",
-  "Segure para cima depois de lançar o inimigo e o herói sobe logo atrás.",
-  "Dificuldade das seis fases ajustada para o ritmo novo."
+  "Combate mais solto: pulo e defesa saem do golpe na hora, e segurar o Forte vale a pena com toda arma.",
+  "Armas de duas mãos ganharam Esquiva no botão Defesa. Com qualquer arma: para baixo + Especial.",
+  "Vaelis bate de perto. Segure o Forte e solte para lançar fogo, gelo ou raio.",
+  "Inimigos e chefes atacam com aviso mais claro e variam mais os golpes. Chefes duram bem também em dupla e trio.",
+  "Fases com acontecimentos novos, pólvora, maré, navio fantasma e um segredo em cada uma.",
+  "Magias mais fortes conforme o nível, experiência e ouro melhor distribuídos.",
+  "Dicas na hora certa para quem começa, mochila que para a fase e Equipar as melhores.",
+  "Jogo mais leve, sem travar ao trocar de trecho, e cada arma com o seu som."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.61-teste.zip",
- "tamanho": 76291379,
- "sha256": "a9cffadca7d4832006ffbf0f9b5dbc0a0647e6e12aac4ed218212ba3cfda9a19"
+ "arquivo": "Veyrclaw_atualizacao_0.62-teste.zip",
+ "tamanho": 76368334,
+ "sha256": "d9d8810c61f9d67e0fd29997c70bf78ba9bcdc077caad56afd82c35a623d6cc7"
 }
