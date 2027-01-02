@@ -2,17 +2,17 @@
  "app": "com.veyrclaw.clearriver",
  "formato": 1,
  "base": 55,
- "versao": 61,
- "nome": "0.60-teste",
+ "versao": 62,
+ "nome": "0.61-teste",
  "notas": [
-  "Dois heróis novos: Corvan, o Necromante, e Rufo, o Ladino. Cada um com três armas e 18 magias.",
-  "Corvan envenena, levanta esqueletos que lutam por ele e recupera vida do que fere.",
-  "Rufo bate rápido, acerta pelas costas, atira facas e arma truques.",
-  "Seleção com ficha do herói: história, armas, magias e pontos fortes antes de começar.",
-  "Os seis heróis na taverna: quem não está em jogo fica à mesa.",
-  "Flecha do Kael menor. Ícones novos nos atributos, dificuldades, vidas e metas."
+  "Todos os heróis batem mais devagar no começo, e cada golpe pesa mais. A velocidade cresce com o nível e com a Agilidade.",
+  "Corvan agora bate de perto com o cajado. Segure o Forte e solte para lançar uma chama verde, uma de cada vez.",
+  "Vaelis: a faísca do Fraco segurado sai bem mais devagar no começo.",
+  "Depois de acertar, Defesa e Pulo saem do golpe na hora.",
+  "Segure para cima depois de lançar o inimigo e o herói sobe logo atrás.",
+  "Dificuldade das seis fases ajustada para o ritmo novo."
  ],
- "arquivo": "Veyrclaw_atualizacao_0.60-teste.zip",
- "tamanho": 76289457,
- "sha256": "c5be4fa156781fd275b48dd81b07da168be978b903f92815b0ff4a162b92b0ce"
+ "arquivo": "Veyrclaw_atualizacao_0.61-teste.zip",
+ "tamanho": 76291379,
+ "sha256": "a9cffadca7d4832006ffbf0f9b5dbc0a0647e6e12aac4ed218212ba3cfda9a19"
 }
